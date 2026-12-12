@@ -32,3 +32,14 @@ See [docs/SETUP_GUIDE.md](docs/SETUP_GUIDE.md).
 - Import stories from Jira
 - Export in a TestRail-friendly format
 - Generate Karate feature files from an API spec
+
+## Application Screenshots
+
+### 1. Application Interface
+![Application Homepage](screenshots/app_homepage.png)
+
+### 2. AI-Generated Test Cases
+![Generated Test Cases](screenshots/generated_test_cases.png)
+
+### 3. Excel Export
+![Excel Output](screenshots/excel_output.png)
