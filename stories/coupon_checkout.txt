@@ -1,0 +1,7 @@
+As a shopper, I want to apply a coupon so that I get a discount.
+
+Acceptance criteria:
+- Minimum order value is Rs 500
+- Discount is 10%, up to Rs 150
+- Expired or already used coupons are rejected
+- Only one coupon per order

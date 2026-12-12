@@ -1,0 +1,6 @@
+google-genai
+streamlit>=1.40
+pandas>=2.1
+openpyxl
+pydantic>=2
+python-dotenv

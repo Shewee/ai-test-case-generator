@@ -1,0 +1,7 @@
+As a wallet user, I want to send money to another user so that I can pay them.
+
+Acceptance criteria:
+- Amount must be between Rs 1 and Rs 10,000
+- Balance must be sufficient
+- Daily limit is Rs 25,000
+- A retried request must not debit twice

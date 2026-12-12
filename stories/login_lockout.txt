@@ -1,0 +1,6 @@
+As a registered user, I want to log in with email and password so that I can access my account.
+
+Acceptance criteria:
+- Valid credentials open the dashboard
+- Wrong credentials show a generic error
+- 5 failed attempts lock the account for 15 minutes
