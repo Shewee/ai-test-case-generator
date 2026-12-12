@@ -1,7 +1,4 @@
 # Setup guide (Windows; Mac/Linux differences noted)
-
-Use your personal laptop and personal accounts.
-
 ## 1. Install the tools
 - Python 3.11 or newer from python.org (tick "Add Python to PATH")
 - VS Code
